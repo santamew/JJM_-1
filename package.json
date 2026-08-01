@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "bcrypt": "^5.1.0",
+    "bcrypt": "^6.0.0",
     "bootstrap": "^5.2.3",
     "bootstrap-icons": "^1.10.2",
     "dotenv": "^16.0.3",
@@ -12,7 +12,7 @@
     "method-override": "^3.0.0",
     "moment": "^2.29.4",
     "mongoose": "^6.8.0",
-    "nodemon": "^2.0.20",
+    "nodemon": "^3.1.14",
     "passport": "^0.6.0",
     "passport-local": "^1.0.0"
   },
